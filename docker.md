@@ -27,7 +27,7 @@ services:
     restart: always
     image: jrottenberg/ffmpeg:3.3-alpine
     container_name: fablab_ffmpeg
-    command: ["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", "rtsp://10.132.193.9//ch0.h264", "-f", "image2", "-vf", "fps=1/3", "-y", "-update", "1", "latest.jpg" ]
+    command: ["-hide_banner", "-loglevel", "error", "-i", "rtsp://10.132.193.9//ch0.h264", "-f", "image2", "-vf", "fps=1/3", "-y", "-update", "1", "latest.jpg" ]
     volumes:
       - ${PWD}:/tmp/workdir
     network_mode: "host"
