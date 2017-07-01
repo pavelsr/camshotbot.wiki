@@ -34,7 +34,7 @@ services:
 
 ```
 
-Assuming that RTSP stream from security camera is available by `rtsp://10.132.193.9//ch0.h264` address
+Assuming that RTSP stream from security camera is available by `rtsp://10.132.193.9//ch0.h264` address under `host` network
 
 ## compose file for webhook (assume that you use [nginx-proxy](https://github.com/jwilder/nginx-proxy))
 
