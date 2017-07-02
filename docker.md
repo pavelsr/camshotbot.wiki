@@ -10,7 +10,7 @@ services:
 
   bot:
     restart: always
-    image: pavelsr/camerabot
+    image: pavelsr/camshotbot
     container_name: fablab_camshotbot
     environment:
      CAMSHOTBOT_TELEGRAM_API_TOKEN: ''
