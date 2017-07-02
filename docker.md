@@ -11,7 +11,7 @@ services:
   bot:
     restart: always
     image: pavelsr/camerabot
-    container_name: fablab_camera_bot
+    container_name: fablab_camshotbot
     environment:
      CAMSHOTBOT_TELEGRAM_API_TOKEN: ''
      CAMSHOTBOT_POLLING: 1 # set if server has no public domain
