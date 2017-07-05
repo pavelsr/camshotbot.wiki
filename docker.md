@@ -54,3 +54,10 @@ RUN apk update && \
   apk del perl-dev g++ make wget curl && \
   rm -rf /root/.cpanm/* /usr/local/share/man/*
 ```
+
+
+## debug ffmpeg
+
+If something is wrong with getting screenshots via ffmpeg at your host try to install ffmpeg package natively, run same command as docker container and check output after Ctrl+C
+
+ 
