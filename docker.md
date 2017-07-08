@@ -36,7 +36,20 @@ services:
 
 Assuming that RTSP stream from security camera is available by `rtsp://10.132.193.9//ch0.h264` address under `host` network
 
-## compose file for webhook (assume that you use [nginx-proxy](https://github.com/jwilder/nginx-proxy))
+## compose file for webhook 
+
+(assume that you use [nginx-proxy](https://github.com/jwilder/nginx-proxy))
+
+If you see in `/status` `Connection timed out` error check `curl -X POST https://<bot_domain>/<api_token>` or send some fake data.
+
+Also check all requirements from https://core.telegram.org/bots/webhooks
+
+You can update certificates manually:
+
+```
+rm -rf ../certs/camerabot.fablab61.ru
+docker exec -it letsencrypt-nginx-proxy-companion ./update_certs
+```
 
 
 ## Dockerfile for pavelsr/camerabot
