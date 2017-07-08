@@ -60,4 +60,10 @@ RUN apk update && \
 
 If something is wrong with getting screenshots via ffmpeg at your host try to install ffmpeg package natively, run same command as docker container and check output after Ctrl+C
 
- 
+ ## command options
+
+In theory such command will be a little faster:
+
+```
+command: ["-hide_banner", "-loglevel", "debug", "-i", "rtsp://10.132.193.9//ch1.h264", "-c:v", "libx264", "-analyzeduration", "10000000", "-probesize", "1000000", "-t", "1", "-rtsp_transport", "tcp", "-f", "image2", "-vf", "fps=1/3", "-y", "-update", "1", "latest.jpg" ]
+```
