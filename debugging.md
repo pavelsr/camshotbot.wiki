@@ -12,7 +12,7 @@ So firstly make sure that screenshots are saving fine bu running this from
 
 
 ```
-docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:alpine -hide_banner -loglevel debug -i rtsp://192.168.31.179//ch0.h264 -f image2 -vframes 1 -latest.jpg
+docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:alpine -hide_banner -loglevel debug -i rtsp://192.168.31.179//ch0.h264 -f image2 -vframes 1 latest.jpg
 ```
 
 Options:
@@ -27,9 +27,7 @@ Options:
 then try to run docker without docker-compose:
 
 ```
-docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:alpine -hide_banner -loglevel debug -i rtsp://192.168.31.179//ch0.h264 -f image2 -vf fps=1/3 -y latest.jpg
-
-
+docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:alpine -hide_banner -loglevel debug -i rtsp://192.168.31.179//ch0.h264 -f image2 -vf fps=1/3 -update 1 -y latest.jpg
 
 ```
 
