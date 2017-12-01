@@ -24,7 +24,12 @@ Options:
 -y                  overwrite output files
 ```
 
+then try to run docker without docker-compose:
 
-Dockerfiles:
+```
+docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:alpine -hide_banner -loglevel debug -i rtsp://192.168.31.179//ch0.h264 -f image2 -vf fps=1/3 -y latest.jpg
 
+
+
+```
 
