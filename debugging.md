@@ -12,7 +12,7 @@ So firstly make sure that screenshots are saving fine bu running this from
 
 
 ```
-docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:alpine ffmpeg -hide_banner -loglevel debug -i rtsp://192.168.31.179//ch0.h264 -f image2 -vframes 1 -latest.jpg
+docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:alpine -hide_banner -loglevel debug -i rtsp://192.168.31.179//ch0.h264 -f image2 -vframes 1 -latest.jpg
 ```
 
 Options:
