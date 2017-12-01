@@ -17,7 +17,7 @@ docker run -it --network host -v $(pwd):/tmp/workdir pavelsr/ffmpeg-raspberry:al
 
 Options:
 
-``
+```
 -f fmt              force format
 -vf filter_graph    set video filters
 -vframes 1 
