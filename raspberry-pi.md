@@ -30,3 +30,10 @@ services:
       - ${PWD}:/tmp/workdir
     network_mode: "host"
 ```
+
+## Installing docker-compose on raspberry pi:
+
+```
+pip install docker-compose
+
+```
